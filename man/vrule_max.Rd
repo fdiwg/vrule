@@ -6,88 +6,85 @@
 \title{vrule_max}
 \description{
 vrule_max
-
-vrule_max
-}
-\details{
-vrule_max
 }
 \section{Super classes}{
-\code{\link[vrule:vrule_abstract]{vrule::vrule_abstract}} -> \code{\link[vrule:vrule_operator_binary]{vrule::vrule_operator_binary}} -> \code{\link[vrule:vrule_operator_relational]{vrule::vrule_operator_relational}} -> \code{vrule_max}
+\code{\link[vrule:vrule_abstract]{vrule_abstract}} -> \code{\link[vrule:vrule_operator_binary]{vrule_operator_binary}} -> \code{\link[vrule:vrule_operator_relational]{vrule_operator_relational}} -> \code{vrule_max}
 }
 \section{Methods}{
 \subsection{Public methods}{
-\itemize{
-\item \href{#method-vrule_max-new}{\code{vrule_max$new()}}
-\item \href{#method-vrule_max-validate}{\code{vrule_max$validate()}}
-\item \href{#method-vrule_max-clone}{\code{vrule_max$clone()}}
+  \itemize{
+    \item \href{#method-vrule_max-initialize}{\code{vrule_max$new()}}
+    \item \href{#method-vrule_max-validate}{\code{vrule_max$validate()}}
+    \item \href{#method-vrule_max-clone}{\code{vrule_max$clone()}}
+  }
 }
-}
-\if{html}{\out{
-<details open><summary>Inherited methods</summary>
+\if{html}{\out{<details open><summary>Inherited methods</summary>
 <ul>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule::vrule_abstract$getCategory()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule::vrule_abstract$getName()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule::vrule_abstract$getType()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule_abstract$getCategory()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule_abstract$getName()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule_abstract$getType()</code></a></span></li>
 </ul>
-</details>
-}}
+</details>}}
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-vrule_max-new"></a>}}
-\if{latex}{\out{\hypertarget{method-vrule_max-new}{}}}
-\subsection{Method \code{new()}}{
-Initializes a max threshold validation rule
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_max$new(maxValue, ...)}\if{html}{\out{</div>}}
+\if{html}{\out{<a id="method-vrule_max-initialize"></a>}}
+\if{latex}{\out{\hypertarget{method-vrule_max-initialize}{}}}
+\subsection{\code{vrule_max$new()}}{
+  Initializes a max threshold validation rule
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_max$new(maxValue, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{maxValue}}{max value}
+      \item{\code{...}}{any other arg}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{maxValue}}{max value}
-
-\item{\code{...}}{any other arg}
-}
-\if{html}{\out{</div>}}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_max-validate"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_max-validate}{}}}
-\subsection{Method \code{validate()}}{
-Validates data based on a max threshold
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_max$validate(value, ...)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_max$validate()}}{
+  Validates data based on a max threshold
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_max$validate(value, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{value}}{value}
+      \item{\code{...}}{any other args}
+    }
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Returns}{
+    a validation report, object of class \link{vrule_report}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{value}}{value}
-
-\item{\code{...}}{any other args}
-}
-\if{html}{\out{</div>}}
-}
-\subsection{Returns}{
-a validation report, object of class \link{vrule_report}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_max-clone"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_max-clone}{}}}
-\subsection{Method \code{clone()}}{
-The objects of this class are cloneable with this method.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_max$clone(deep = FALSE)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_max$clone()}}{
+  The objects of this class are cloneable with this method.
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_max$clone(deep = FALSE)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{deep}}{Whether to make a deep clone.}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{deep}}{Whether to make a deep clone.}
-}
-\if{html}{\out{</div>}}
-}
-}
 }

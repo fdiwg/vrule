@@ -9,7 +9,7 @@
 vrule_coordinates
 }
 \section{Super classes}{
-\code{vrule_abstract} -> \code{vrule_abstract_simple} -> \code{\link[vrule:vrule_datatype]{vrule_datatype}} -> \code{\link[vrule:vrule_numeric]{vrule_numeric}} -> \code{vrule_coordinates}
+\code{\link[vrule:vrule_abstract]{vrule_abstract}} -> \code{\link[vrule:vrule_abstract_simple]{vrule_abstract_simple}} -> \code{\link[vrule:vrule_datatype]{vrule_datatype}} -> \code{\link[vrule:vrule_numeric]{vrule_numeric}} -> \code{vrule_coordinates}
 }
 \section{Methods}{
 \subsection{Public methods}{
@@ -21,9 +21,9 @@ vrule_coordinates
 }
 \if{html}{\out{<details open><summary>Inherited methods</summary>
 <ul>
-  <li><code>vrule_abstract$getCategory()</code></li>
-  <li><code>vrule_abstract$getName()</code></li>
-  <li><code>vrule_abstract$getType()</code></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule_abstract$getCategory()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule_abstract$getName()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule_abstract$getType()</code></a></span></li>
 </ul>
 </details>}}
 \if{html}{\out{<hr>}}
@@ -39,6 +39,14 @@ vrule_coordinates
 )}
     \if{html}{\out{</div>}}
   }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{na_allowed}}{is NA allowed?}
+      \item{\code{...}}{any other arg}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
 \if{html}{\out{<hr>}}
@@ -48,6 +56,14 @@ vrule_coordinates
   \subsection{Usage}{
     \if{html}{\out{<div class="r">}}
     \preformatted{vrule_coordinates$validate(value, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{value}}{value}
+      \item{\code{...}}{any other args}
+    }
     \if{html}{\out{</div>}}
   }
 }

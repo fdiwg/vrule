@@ -47,12 +47,9 @@ vrule_raw_codelist <- R6Class("vrule_raw_codelist",
 
 #' vrule_codelist_R
 #' @name vrule_codelist_R
+#' @title Validate against values from an R package
 #' @docType class
 #' @importFrom R6 R6Class
-#' @export
-#' Validate against values from an R package
-#' @name vrule_codelist_R
-#' @docType class
 #' @export
 vrule_codelist_R <- R6::R6Class(
   "vrule_codelist_R",

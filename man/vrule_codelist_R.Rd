@@ -3,12 +3,12 @@
 \docType{class}
 \name{vrule_codelist_R}
 \alias{vrule_codelist_R}
-\title{vrule_codelist_R}
+\title{Validate against values from an R package}
 \description{
 vrule_codelist_R
 }
 \section{Super classes}{
-\code{vrule_abstract} -> \code{vrule_abstract_simple} -> \code{\link[vrule:vrule_raw_codelist]{vrule_raw_codelist}} -> \code{vrule_codelist_R}
+\code{\link[vrule:vrule_abstract]{vrule_abstract}} -> \code{\link[vrule:vrule_abstract_simple]{vrule_abstract_simple}} -> \code{\link[vrule:vrule_raw_codelist]{vrule_raw_codelist}} -> \code{vrule_codelist_R}
 }
 \section{Methods}{
 \subsection{Public methods}{
@@ -19,9 +19,9 @@ vrule_codelist_R
 }
 \if{html}{\out{<details open><summary>Inherited methods</summary>
 <ul>
-  <li><code>vrule_abstract$getCategory()</code></li>
-  <li><code>vrule_abstract$getName()</code></li>
-  <li><code>vrule_abstract$getType()</code></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule_abstract$getCategory()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule_abstract$getName()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule_abstract$getType()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_raw_codelist" data-id="validate"><a href='../../vrule/html/vrule_raw_codelist.html#method-vrule_raw_codelist-validate'><code>vrule_raw_codelist$validate()</code></a></span></li>
 </ul>
 </details>}}
@@ -32,6 +32,13 @@ vrule_codelist_R
   \subsection{Usage}{
     \if{html}{\out{<div class="r">}}
     \preformatted{vrule_codelist_R$new(ref_package, ref_data, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{...}}{any other arg}
+    }
     \if{html}{\out{</div>}}
   }
 }

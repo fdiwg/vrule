@@ -8,7 +8,7 @@
 TRIAL vrule_lonlat_in_shape
 }
 \section{Super classes}{
-\code{vrule_abstract} -> \code{vrule_abstract_complex} -> \code{vrule_lonlat_in_shape}
+\code{\link[vrule:vrule_abstract]{vrule_abstract}} -> \code{\link[vrule:vrule_abstract_complex]{vrule_abstract_complex}} -> \code{vrule_lonlat_in_shape}
 }
 \section{Methods}{
 \subsection{Public methods}{
@@ -20,9 +20,9 @@ TRIAL vrule_lonlat_in_shape
 }
 \if{html}{\out{<details open><summary>Inherited methods</summary>
 <ul>
-  <li><code>vrule_abstract$getCategory()</code></li>
-  <li><code>vrule_abstract$getName()</code></li>
-  <li><code>vrule_abstract$getType()</code></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule_abstract$getCategory()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule_abstract$getName()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule_abstract$getType()</code></a></span></li>
 </ul>
 </details>}}
 \if{html}{\out{<hr>}}
@@ -41,6 +41,13 @@ TRIAL vrule_lonlat_in_shape
 )}
     \if{html}{\out{</div>}}
   }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{...}}{args}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
 \if{html}{\out{<hr>}}
@@ -50,6 +57,14 @@ TRIAL vrule_lonlat_in_shape
   \subsection{Usage}{
     \if{html}{\out{<div class="r">}}
     \preformatted{vrule_lonlat_in_shape$validate(value, row, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{value}}{value}
+      \item{\code{...}}{any other args}
+    }
     \if{html}{\out{</div>}}
   }
 }
