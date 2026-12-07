@@ -273,7 +273,7 @@ format_spec = R6Class("format_spec",
           ))
         }
         rep$report$col_alias = sapply(1:nrow(rep$report), function(i){
-          print(colnames(x)[rep$report[i,]$j])
+          #print(colnames(x)[rep$report[i,]$j])
           if(colnames(x)[rep$report[i,]$j] %in% spec$aliases) colnames(x)[rep$report[i,]$j] else NA
         })
         return(rep$report)

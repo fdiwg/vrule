@@ -6,83 +6,84 @@
 \title{vrule_abstract_simple}
 \description{
 vrule_abstract_simple
-
-vrule_abstract_simple
 }
 \section{Super class}{
-\code{\link[vrule:vrule_abstract]{vrule::vrule_abstract}} -> \code{vrule_abstract_simple}
+\code{\link[vrule:vrule_abstract]{vrule_abstract}} -> \code{vrule_abstract_simple}
 }
 \section{Methods}{
 \subsection{Public methods}{
-\itemize{
-\item \href{#method-vrule_abstract_simple-new}{\code{vrule_abstract_simple$new()}}
-\item \href{#method-vrule_abstract_simple-validate}{\code{vrule_abstract_simple$validate()}}
-\item \href{#method-vrule_abstract_simple-clone}{\code{vrule_abstract_simple$clone()}}
+  \itemize{
+    \item \href{#method-vrule_abstract_simple-initialize}{\code{vrule_abstract_simple$new()}}
+    \item \href{#method-vrule_abstract_simple-validate}{\code{vrule_abstract_simple$validate()}}
+    \item \href{#method-vrule_abstract_simple-clone}{\code{vrule_abstract_simple$clone()}}
+  }
 }
-}
-\if{html}{\out{
-<details open><summary>Inherited methods</summary>
+\if{html}{\out{<details open><summary>Inherited methods</summary>
 <ul>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule::vrule_abstract$getCategory()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule::vrule_abstract$getName()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule::vrule_abstract$getType()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule_abstract$getCategory()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule_abstract$getName()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule_abstract$getType()</code></a></span></li>
 </ul>
-</details>
-}}
+</details>}}
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-vrule_abstract_simple-new"></a>}}
-\if{latex}{\out{\hypertarget{method-vrule_abstract_simple-new}{}}}
-\subsection{Method \code{new()}}{
-Initializes an abstract simple validation rule
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_abstract_simple$new(...)}\if{html}{\out{</div>}}
+\if{html}{\out{<a id="method-vrule_abstract_simple-initialize"></a>}}
+\if{latex}{\out{\hypertarget{method-vrule_abstract_simple-initialize}{}}}
+\subsection{\code{vrule_abstract_simple$new()}}{
+  Initializes an abstract simple validation rule
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_abstract_simple$new(...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{...}}{args}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{...}}{args}
-}
-\if{html}{\out{</div>}}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_abstract_simple-validate"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_abstract_simple-validate}{}}}
-\subsection{Method \code{validate()}}{
-Abstract method to validate data
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_abstract_simple$validate(value, ...)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_abstract_simple$validate()}}{
+  Abstract method to validate data
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_abstract_simple$validate(value, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{value}}{value}
+      \item{\code{...}}{any other args}
+    }
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Returns}{
+    a validation report, object of class \link{vrule_report}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{value}}{value}
-
-\item{\code{...}}{any other args}
-}
-\if{html}{\out{</div>}}
-}
-\subsection{Returns}{
-a validation report, object of class \link{vrule_report}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_abstract_simple-clone"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_abstract_simple-clone}{}}}
-\subsection{Method \code{clone()}}{
-The objects of this class are cloneable with this method.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_abstract_simple$clone(deep = FALSE)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_abstract_simple$clone()}}{
+  The objects of this class are cloneable with this method.
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_abstract_simple$clone(deep = FALSE)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{deep}}{Whether to make a deep clone.}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{deep}}{Whether to make a deep clone.}
-}
-\if{html}{\out{</div>}}
-}
-}
 }

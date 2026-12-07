@@ -6,92 +6,92 @@
 \title{vrule_raw_codelist}
 \description{
 vrule_raw_codelist
-
-vrule_raw_codelist
 }
 \section{Super classes}{
-\code{\link[vrule:vrule_abstract]{vrule::vrule_abstract}} -> \code{\link[vrule:vrule_abstract_simple]{vrule::vrule_abstract_simple}} -> \code{vrule_raw_codelist}
+\code{\link[vrule:vrule_abstract]{vrule_abstract}} -> \code{\link[vrule:vrule_abstract_simple]{vrule_abstract_simple}} -> \code{vrule_raw_codelist}
 }
 \section{Public fields}{
-\if{html}{\out{<div class="r6-fields">}}
-\describe{
-\item{\code{ref_values}}{ref values}
-}
-\if{html}{\out{</div>}}
+  \if{html}{\out{<div class="r6-fields">}}
+  \describe{
+    \item{\code{ref_values}}{ref values}
+  }
+  \if{html}{\out{</div>}}
 }
 \section{Methods}{
 \subsection{Public methods}{
-\itemize{
-\item \href{#method-vrule_raw_codelist-new}{\code{vrule_raw_codelist$new()}}
-\item \href{#method-vrule_raw_codelist-validate}{\code{vrule_raw_codelist$validate()}}
-\item \href{#method-vrule_raw_codelist-clone}{\code{vrule_raw_codelist$clone()}}
+  \itemize{
+    \item \href{#method-vrule_raw_codelist-initialize}{\code{vrule_raw_codelist$new()}}
+    \item \href{#method-vrule_raw_codelist-validate}{\code{vrule_raw_codelist$validate()}}
+    \item \href{#method-vrule_raw_codelist-clone}{\code{vrule_raw_codelist$clone()}}
+  }
 }
-}
-\if{html}{\out{
-<details open><summary>Inherited methods</summary>
+\if{html}{\out{<details open><summary>Inherited methods</summary>
 <ul>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule::vrule_abstract$getCategory()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule::vrule_abstract$getName()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule::vrule_abstract$getType()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule_abstract$getCategory()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule_abstract$getName()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule_abstract$getType()</code></a></span></li>
 </ul>
-</details>
-}}
+</details>}}
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-vrule_raw_codelist-new"></a>}}
-\if{latex}{\out{\hypertarget{method-vrule_raw_codelist-new}{}}}
-\subsection{Method \code{new()}}{
-Initializes a raw codelist validation rule
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_raw_codelist$new(ref_values = NULL, ...)}\if{html}{\out{</div>}}
+\if{html}{\out{<a id="method-vrule_raw_codelist-initialize"></a>}}
+\if{latex}{\out{\hypertarget{method-vrule_raw_codelist-initialize}{}}}
+\subsection{\code{vrule_raw_codelist$new()}}{
+  Initializes a raw codelist validation rule
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_raw_codelist$new(ref_values = NULL, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{ref_values}}{the raw codelists values}
+      \item{\code{...}}{any other arg}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{ref_values}}{the raw codelists values}
-
-\item{\code{...}}{any other arg}
-}
-\if{html}{\out{</div>}}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_raw_codelist-validate"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_raw_codelist-validate}{}}}
-\subsection{Method \code{validate()}}{
-Validates value with a raw codelist validation rule
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_raw_codelist$validate(value, ...)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_raw_codelist$validate()}}{
+  Validates value with a raw codelist validation rule
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_raw_codelist$validate(value, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{value}}{value}
+      \item{\code{...}}{any other args}
+    }
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Returns}{
+    a validation report, object of class \link{vrule_report}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{value}}{value}
-
-\item{\code{...}}{any other args}
-}
-\if{html}{\out{</div>}}
-}
-\subsection{Returns}{
-a validation report, object of class \link{vrule_report}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_raw_codelist-clone"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_raw_codelist-clone}{}}}
-\subsection{Method \code{clone()}}{
-The objects of this class are cloneable with this method.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_raw_codelist$clone(deep = FALSE)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_raw_codelist$clone()}}{
+  The objects of this class are cloneable with this method.
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_raw_codelist$clone(deep = FALSE)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{deep}}{Whether to make a deep clone.}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{deep}}{Whether to make a deep clone.}
-}
-\if{html}{\out{</div>}}
-}
-}
 }
