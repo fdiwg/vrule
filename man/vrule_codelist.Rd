@@ -6,119 +6,115 @@
 \title{vrule_codelist}
 \description{
 vrule_codelist
-
-vrule_codelist
 }
 \section{Super classes}{
-\code{\link[vrule:vrule_abstract]{vrule::vrule_abstract}} -> \code{\link[vrule:vrule_abstract_simple]{vrule::vrule_abstract_simple}} -> \code{vrule_codelist}
+\code{\link[vrule:vrule_abstract]{vrule_abstract}} -> \code{\link[vrule:vrule_abstract_simple]{vrule_abstract_simple}} -> \code{vrule_codelist}
 }
 \section{Public fields}{
-\if{html}{\out{<div class="r6-fields">}}
-\describe{
-\item{\code{ref_data_url}}{ref data url}
+  \if{html}{\out{<div class="r6-fields">}}
+  \describe{
+    \item{\code{ref_data_url}}{ref data url}
 
-\item{\code{ref_data}}{ref data}
+    \item{\code{ref_data}}{ref data}
 
-\item{\code{ref_data_column}}{ref data column}
+    \item{\code{ref_data_column}}{ref data column}
 
-\item{\code{ref_data_column_alt}}{ref data alternate column}
+    \item{\code{ref_data_column_alt}}{ref data alternate column}
 
-\item{\code{ref_meta_url}}{ref metadata url}
+    \item{\code{ref_meta_url}}{ref metadata url}
 
-\item{\code{ref_meta}}{ref metadata}
+    \item{\code{ref_meta}}{ref metadata}
 
-\item{\code{allow_labels}}{allow labels?}
-}
-\if{html}{\out{</div>}}
+    \item{\code{allow_labels}}{allow labels?}
+  }
+  \if{html}{\out{</div>}}
 }
 \section{Methods}{
 \subsection{Public methods}{
-\itemize{
-\item \href{#method-vrule_codelist-new}{\code{vrule_codelist$new()}}
-\item \href{#method-vrule_codelist-validate}{\code{vrule_codelist$validate()}}
-\item \href{#method-vrule_codelist-clone}{\code{vrule_codelist$clone()}}
+  \itemize{
+    \item \href{#method-vrule_codelist-initialize}{\code{vrule_codelist$new()}}
+    \item \href{#method-vrule_codelist-validate}{\code{vrule_codelist$validate()}}
+    \item \href{#method-vrule_codelist-clone}{\code{vrule_codelist$clone()}}
+  }
 }
-}
-\if{html}{\out{
-<details open><summary>Inherited methods</summary>
+\if{html}{\out{<details open><summary>Inherited methods</summary>
 <ul>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule::vrule_abstract$getCategory()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule::vrule_abstract$getName()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule::vrule_abstract$getType()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule_abstract$getCategory()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule_abstract$getName()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule_abstract$getType()</code></a></span></li>
 </ul>
-</details>
-}}
+</details>}}
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-vrule_codelist-new"></a>}}
-\if{latex}{\out{\hypertarget{method-vrule_codelist-new}{}}}
-\subsection{Method \code{new()}}{
-Initializes a codelist validation rule
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_codelist$new(
+\if{html}{\out{<a id="method-vrule_codelist-initialize"></a>}}
+\if{latex}{\out{\hypertarget{method-vrule_codelist-initialize}{}}}
+\subsection{\code{vrule_codelist$new()}}{
+  Initializes a codelist validation rule
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_codelist$new(
   ref_data_url = NULL,
   ref_data_column = "code",
   ref_data_column_alt = "label",
   allow_labels = FALSE,
   ref_meta_url = NULL,
   ...
-)}\if{html}{\out{</div>}}
+)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{ref_data_url}}{ref data url}
+      \item{\code{ref_data_column}}{ref data column}
+      \item{\code{ref_data_column_alt}}{ref data alternate column}
+      \item{\code{allow_labels}}{Allow labels?}
+      \item{\code{ref_meta_url}}{ref metadata url}
+      \item{\code{...}}{any other arg}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{ref_data_url}}{ref data url}
-
-\item{\code{ref_data_column}}{ref data column}
-
-\item{\code{ref_data_column_alt}}{ref data alternate column}
-
-\item{\code{allow_labels}}{Allow labels?}
-
-\item{\code{ref_meta_url}}{ref metadata url}
-
-\item{\code{...}}{any other arg}
-}
-\if{html}{\out{</div>}}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_codelist-validate"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_codelist-validate}{}}}
-\subsection{Method \code{validate()}}{
-Validates value with a codelist validation rule
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_codelist$validate(value, ...)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_codelist$validate()}}{
+  Validates value with a codelist validation rule
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_codelist$validate(value, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{value}}{value}
+      \item{\code{...}}{any other args}
+    }
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Returns}{
+    a validation report, object of class \link{vrule_report}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{value}}{value}
-
-\item{\code{...}}{any other args}
-}
-\if{html}{\out{</div>}}
-}
-\subsection{Returns}{
-a validation report, object of class \link{vrule_report}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_codelist-clone"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_codelist-clone}{}}}
-\subsection{Method \code{clone()}}{
-The objects of this class are cloneable with this method.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_codelist$clone(deep = FALSE)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_codelist$clone()}}{
+  The objects of this class are cloneable with this method.
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_codelist$clone(deep = FALSE)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{deep}}{Whether to make a deep clone.}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{deep}}{Whether to make a deep clone.}
-}
-\if{html}{\out{</div>}}
-}
-}
 }

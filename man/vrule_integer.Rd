@@ -6,85 +6,85 @@
 \title{vrule_integer}
 \description{
 vrule_integer
-
-vrule_integer
 }
 \section{Super classes}{
-\code{\link[vrule:vrule_abstract]{vrule::vrule_abstract}} -> \code{\link[vrule:vrule_abstract_simple]{vrule::vrule_abstract_simple}} -> \code{\link[vrule:vrule_datatype]{vrule::vrule_datatype}} -> \code{vrule_integer}
+\code{\link[vrule:vrule_abstract]{vrule_abstract}} -> \code{\link[vrule:vrule_abstract_simple]{vrule_abstract_simple}} -> \code{\link[vrule:vrule_datatype]{vrule_datatype}} -> \code{vrule_integer}
 }
 \section{Methods}{
 \subsection{Public methods}{
-\itemize{
-\item \href{#method-vrule_integer-new}{\code{vrule_integer$new()}}
-\item \href{#method-vrule_integer-validate}{\code{vrule_integer$validate()}}
-\item \href{#method-vrule_integer-clone}{\code{vrule_integer$clone()}}
+  \itemize{
+    \item \href{#method-vrule_integer-initialize}{\code{vrule_integer$new()}}
+    \item \href{#method-vrule_integer-validate}{\code{vrule_integer$validate()}}
+    \item \href{#method-vrule_integer-clone}{\code{vrule_integer$clone()}}
+  }
 }
-}
-\if{html}{\out{
-<details open><summary>Inherited methods</summary>
+\if{html}{\out{<details open><summary>Inherited methods</summary>
 <ul>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule::vrule_abstract$getCategory()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule::vrule_abstract$getName()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule::vrule_abstract$getType()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule_abstract$getCategory()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule_abstract$getName()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule_abstract$getType()</code></a></span></li>
 </ul>
-</details>
-}}
+</details>}}
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-vrule_integer-new"></a>}}
-\if{latex}{\out{\hypertarget{method-vrule_integer-new}{}}}
-\subsection{Method \code{new()}}{
-Initializes a integer data validation rule
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_integer$new(na_allowed = FALSE, ...)}\if{html}{\out{</div>}}
+\if{html}{\out{<a id="method-vrule_integer-initialize"></a>}}
+\if{latex}{\out{\hypertarget{method-vrule_integer-initialize}{}}}
+\subsection{\code{vrule_integer$new()}}{
+  Initializes a integer data validation rule
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_integer$new(na_allowed = FALSE, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{na_allowed}}{is NA allowed?}
+      \item{\code{...}}{any other arg}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{na_allowed}}{is NA allowed?}
-
-\item{\code{...}}{any other arg}
-}
-\if{html}{\out{</div>}}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_integer-validate"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_integer-validate}{}}}
-\subsection{Method \code{validate()}}{
-Method to validate data
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_integer$validate(value, ...)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_integer$validate()}}{
+  Method to validate data
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_integer$validate(value, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{value}}{value}
+      \item{\code{...}}{any other args}
+    }
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Returns}{
+    a validation report, object of class \link{vrule_report}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{value}}{value}
-
-\item{\code{...}}{any other args}
-}
-\if{html}{\out{</div>}}
-}
-\subsection{Returns}{
-a validation report, object of class \link{vrule_report}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_integer-clone"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_integer-clone}{}}}
-\subsection{Method \code{clone()}}{
-The objects of this class are cloneable with this method.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_integer$clone(deep = FALSE)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_integer$clone()}}{
+  The objects of this class are cloneable with this method.
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_integer$clone(deep = FALSE)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{deep}}{Whether to make a deep clone.}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{deep}}{Whether to make a deep clone.}
-}
-\if{html}{\out{</div>}}
-}
-}
 }

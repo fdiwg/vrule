@@ -6,90 +6,86 @@
 \title{vrule_date_threshold}
 \description{
 vrule_date_threshold
-
-vrule_date_threshold
-}
-\details{
-vrule_date_threshold
 }
 \section{Super classes}{
-\code{\link[vrule:vrule_abstract]{vrule::vrule_abstract}} -> \code{\link[vrule:vrule_operator_binary]{vrule::vrule_operator_binary}} -> \code{\link[vrule:vrule_operator_relational]{vrule::vrule_operator_relational}} -> \code{vrule_date_threshold}
+\code{\link[vrule:vrule_abstract]{vrule_abstract}} -> \code{\link[vrule:vrule_operator_binary]{vrule_operator_binary}} -> \code{\link[vrule:vrule_operator_relational]{vrule_operator_relational}} -> \code{vrule_date_threshold}
 }
 \section{Methods}{
 \subsection{Public methods}{
-\itemize{
-\item \href{#method-vrule_date_threshold-new}{\code{vrule_date_threshold$new()}}
-\item \href{#method-vrule_date_threshold-validate}{\code{vrule_date_threshold$validate()}}
-\item \href{#method-vrule_date_threshold-clone}{\code{vrule_date_threshold$clone()}}
+  \itemize{
+    \item \href{#method-vrule_date_threshold-initialize}{\code{vrule_date_threshold$new()}}
+    \item \href{#method-vrule_date_threshold-validate}{\code{vrule_date_threshold$validate()}}
+    \item \href{#method-vrule_date_threshold-clone}{\code{vrule_date_threshold$clone()}}
+  }
 }
-}
-\if{html}{\out{
-<details open><summary>Inherited methods</summary>
+\if{html}{\out{<details open><summary>Inherited methods</summary>
 <ul>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule::vrule_abstract$getCategory()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule::vrule_abstract$getName()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule::vrule_abstract$getType()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getCategory"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getCategory'><code>vrule_abstract$getCategory()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getName"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getName'><code>vrule_abstract$getName()</code></a></span></li>
+  <li><span class="pkg-link" data-pkg="vrule" data-topic="vrule_abstract" data-id="getType"><a href='../../vrule/html/vrule_abstract.html#method-vrule_abstract-getType'><code>vrule_abstract$getType()</code></a></span></li>
 </ul>
-</details>
-}}
+</details>}}
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-vrule_date_threshold-new"></a>}}
-\if{latex}{\out{\hypertarget{method-vrule_date_threshold-new}{}}}
-\subsection{Method \code{new()}}{
-Initializes a date threshold validation rule
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_date_threshold$new(operator, threshold, ...)}\if{html}{\out{</div>}}
+\if{html}{\out{<a id="method-vrule_date_threshold-initialize"></a>}}
+\if{latex}{\out{\hypertarget{method-vrule_date_threshold-initialize}{}}}
+\subsection{\code{vrule_date_threshold$new()}}{
+  Initializes a date threshold validation rule
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_date_threshold$new(operator, threshold, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{operator}}{operator}
+      \item{\code{threshold}}{threshold}
+      \item{\code{...}}{any other arg}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{operator}}{operator}
-
-\item{\code{threshold}}{threshold}
-
-\item{\code{...}}{any other arg}
-}
-\if{html}{\out{</div>}}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_date_threshold-validate"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_date_threshold-validate}{}}}
-\subsection{Method \code{validate()}}{
-Validates data based on a date threshold
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_date_threshold$validate(value, ...)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_date_threshold$validate()}}{
+  Validates data based on a date threshold
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_date_threshold$validate(value, ...)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{value}}{value}
+      \item{\code{...}}{any other args}
+    }
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Returns}{
+    a validation report, object of class \link{vrule_report}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{value}}{value}
-
-\item{\code{...}}{any other args}
-}
-\if{html}{\out{</div>}}
-}
-\subsection{Returns}{
-a validation report, object of class \link{vrule_report}
-}
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-vrule_date_threshold-clone"></a>}}
 \if{latex}{\out{\hypertarget{method-vrule_date_threshold-clone}{}}}
-\subsection{Method \code{clone()}}{
-The objects of this class are cloneable with this method.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{vrule_date_threshold$clone(deep = FALSE)}\if{html}{\out{</div>}}
+\subsection{\code{vrule_date_threshold$clone()}}{
+  The objects of this class are cloneable with this method.
+  \subsection{Usage}{
+    \if{html}{\out{<div class="r">}}
+    \preformatted{vrule_date_threshold$clone(deep = FALSE)}
+    \if{html}{\out{</div>}}
+  }
+  \subsection{Arguments}{
+    \if{html}{\out{<div class="arguments">}}
+    \describe{
+      \item{\code{deep}}{Whether to make a deep clone.}
+    }
+    \if{html}{\out{</div>}}
+  }
 }
 
-\subsection{Arguments}{
-\if{html}{\out{<div class="arguments">}}
-\describe{
-\item{\code{deep}}{Whether to make a deep clone.}
-}
-\if{html}{\out{</div>}}
-}
-}
 }
