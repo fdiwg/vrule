@@ -242,7 +242,7 @@ format_spec = R6Class("format_spec",
 
       #validatePair
       validatePair = function(i,j, data, column_specs){
-        rep = column_specs[[j]]$validate(values = data[i,j], rows = data[i,], row_indices = i)
+        rep = column_specs[[j]]$validate(values = data[[j]][[i]], rows = data[i,], row_indices = i)
         if(nrow(rep$report)==0) return(data.table::data.table(
           i = integer(0), j = integer(0), row = character(0), 
           col = character(0), col_alias = character(0),

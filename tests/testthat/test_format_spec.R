@@ -59,14 +59,31 @@ test_that("validate 1 row with format spec1",{
 
 test_that("format validation supports data frames, tibbles, and data tables",{
   format = vrule::format_spec$new(obj = list(
+    type = "series",
     column_specs = list(
       list(
+        name = "species",
+        dimension = TRUE,
+        rules = list(list(vrule = "raw_codelist", args = list(ref_values = c("ALB", "YFT", "BET"))))
+      ),
+      list(
+        name = "area",
+        dimension = TRUE,
+        rules = list(list(vrule = "raw_codelist", args = list(ref_values = c("27", "21"))))
+      ),
+      list(
         name = "value",
-        rules = list(list(vrule = "raw_codelist", args = list(ref_values = "valid")))
+        dimension = FALSE,
+        rules = list()
       )
     )
   ))
-  data = data.frame(value = c("valid", "invalid", "invalid"), unused = 1:3)
+  data = data.frame(
+    species = c("ALB","ALB", "BET","TTH","YFT","COD"),
+    area = c("27", "27", "21", "21", "27", "01"),
+    value = c(200, 200, 14, 530, 42, 90),
+    unused = rep("t", 6)
+  )
   inputs = list(
     data.frame = data,
     data.table = data.table::as.data.table(data)
@@ -80,37 +97,10 @@ test_that("format validation supports data frames, tibbles, and data tables",{
       format$validate(input, mode = mode)
     })
     expected_error_rows = as.integer(reports[[1]]$i[reports[[1]]$type == "ERROR"])
-    expect_equal(expected_error_rows, c(2L, 3L))
-    for(report in reports[-1]){
-      expect_equal(as.data.frame(report), as.data.frame(reports[[1]]))
-      expect_equal(as.integer(report$i[report$type == "ERROR"]), c(2L, 3L))
-    }
-  }
-})
-
-test_that("series duplicate checks support data tables",{
-  format = vrule::format_spec$new(obj = list(
-    type = "series",
-    column_specs = list(
-      list(name = "id", dimension = TRUE),
-      list(name = "value")
-    )
-  ))
-  data = data.frame(id = c("a", "a"), value = c(1, 2), unused = c(TRUE, FALSE))
-  inputs = list(
-    data.frame = data,
-    data.table = data.table::as.data.table(data)
-  )
-  if(requireNamespace("tibble", quietly = TRUE)){
-    inputs$tibble = tibble::as_tibble(data)
-  }
-
-  reports = lapply(inputs, format$validate)
-  for(report in reports){
-    expect_equal(as.integer(report$i[report$rule == "Duplicate series"]) |> unique(), 2L)
-  }
-  for(report in reports[-1]){
-    expect_equal(as.data.frame(report), as.data.frame(reports[[1]]))
+    expect_equal(expected_error_rows, c(4L, 6L, 6L, 2L, 2L, 2L))
+    
+    expect_equal(waldo::compare(reports[[1]], reports[[2]]) |> length(), 0L)
+    expect_equal(waldo::compare(reports[[1]], reports[[3]]) |> length(), 0L)
   }
 })
 
