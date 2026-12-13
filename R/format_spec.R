@@ -1,3 +1,11 @@
+.subset_format_columns <- function(data, columns){
+  if(data.table::is.data.table(data)){
+    data[, columns, with = FALSE]
+  }else{
+    data[, columns, drop = FALSE]
+  }
+}
+
 #' format_spec
 #' @name format_spec
 #' @docType class
@@ -117,13 +125,9 @@ format_spec = R6Class("format_spec",
     },
     
     #'@description Applies data structure validation
-    #'@param data object of class \link{data.frame} or \link[tibble]{tibble}
+    #'@param data object of class \link{data.frame}, \link[tibble]{tibble}, or \link[data.table]{data.table}
     #'@return an object of class \link{data.frame} if any data structure validation issue is found (ERROR or WARNING), or \code{NULL} if valid
     validateStructure = function(data){
-      if(tibble::is_tibble(data)){
-        data = as.data.frame(data)
-      }
-      
       empty_rep = data.frame(
         i = integer(0),
         j = integer(0),
@@ -187,27 +191,23 @@ format_spec = R6Class("format_spec",
     },
     
     #'@description Applies data series validation
-    #'@param data object of class \link{data.frame} or \link[tibble]{tibble}
+    #'@param data object of class \link{data.frame}, \link[tibble]{tibble}, or \link[data.table]{data.table}
     #'@return an object of class \link{data.frame} if any data series validation issue is found (ERROR or WARNING), or \code{NULL} if valid
     validateSeries = function(data){
       dup_report = NULL
-      if(tibble::is_tibble(data)){
-        data = as.data.frame(data)
-      }
-      
       column_specs <- lapply(colnames(data), self$getColumnSpec)
       null_column_specs <- sapply(column_specs, is.null)
 
       if(length(null_column_specs)>0){
         #ensure we ignore columns not part of the part (no column_spec)
-        data = data[which(!null_column_specs)]
+        data = .subset_format_columns(data, which(!null_column_specs))
         #ensure we retain only non null column specs
         column_specs = column_specs[!null_column_specs]
       }
       
       dimension_specs = column_specs[sapply(column_specs, function(x){x$dimension})]
       dimensions = sapply(dimension_specs, function(x){x$name})
-      dup_idx = duplicated(data[,dimensions])
+      dup_idx = duplicated(.subset_format_columns(data, dimensions))
       if(any(dup_idx)){
         dup_report = do.call("rbind", lapply(which(dup_idx), function(idx){
           data.table::data.table(
@@ -222,30 +222,27 @@ format_spec = R6Class("format_spec",
     },
     
     #'@description Applies data content validation
-    #'@param data object of class \link{data.frame} or \link[tibble]{tibble}
+    #'@param data object of class \link{data.frame}, \link[tibble]{tibble}, or \link[data.table]{data.table}
     #'@param mode validation mode, either "column" (default) or "pair"
     #'@param parallel whether the validation should be run as parallel (default \code{FALSE})
     #'@param ... any other arg
     #'@return an object of class \link{data.frame}
     validateContent = function(data, mode = c("column","pair"), parallel = FALSE, ...){
       mode = match.arg(mode)
-      if(tibble::is_tibble(data)){
-        data = as.data.frame(data)
-      }
-      
       column_specs <- lapply(colnames(data), self$getColumnSpec)
       null_column_specs <- sapply(column_specs, is.null)
       
       if(length(null_column_specs)>0){
         #ensure we ignore columns not part of the part (no column_spec)
-        data = data[which(!null_column_specs)]
+        data = .subset_format_columns(data, which(!null_column_specs))
         #ensure we retain only non null column specs
         column_specs = column_specs[!null_column_specs]
       }
+      row_indices <- seq_len(nrow(data))
 
       #validatePair
       validatePair = function(i,j, data, column_specs){
-        rep = column_specs[[j]]$validate(values = data[i,j], rows = data[i,])
+        rep = column_specs[[j]]$validate(values = data[i,j], rows = data[i,], row_indices = i)
         if(nrow(rep$report)==0) return(data.table::data.table(
           i = integer(0), j = integer(0), row = character(0), 
           col = character(0), col_alias = character(0),
@@ -262,8 +259,8 @@ format_spec = R6Class("format_spec",
       }
       
       #validateColumn
-      validateColumn = function(x, column, spec) {
-        rep <- spec$validate(values = column, rows = x)
+      validateColumn = function(x, column, spec, row_indices) {
+        rep <- spec$validate(values = column, rows = x, row_indices = row_indices)
         if (nrow(rep$report) == 0) {
           return(data.table::data.table(
             i = integer(0), j = integer(0), row = character(0), 
@@ -316,18 +313,20 @@ format_spec = R6Class("format_spec",
             },
             "column" = {
               chunk_size <- ceiling(nrow(data) / cl_cores)
-              chunks <- split(data, ceiling(seq_len(nrow(data)) / chunk_size))
+              chunks <- split(row_indices, ceiling(row_indices / chunk_size))
               data.table::rbindlist(
                 parallel::parLapply(
                   cl = cl, 1:length(chunks), 
-                  fun = function(i, chunks, column_specs, validateColumn){
-                    outcol = data.table::rbindlist(lapply(1:ncol(chunks[[i]]), function(j){
-                      validateColumn(x = chunks[[i]], column = chunks[[i]][[j]], spec = column_specs[[j]])
+                  fun = function(i, chunks, data, column_specs, validateColumn){
+                    chunk = data[chunks[[i]],]
+                    outcol = data.table::rbindlist(lapply(1:ncol(chunk), function(j){
+                      validateColumn(x = chunk, column = chunk[[j]], spec = column_specs[[j]], row_indices = chunks[[i]])
                     }))
                     data.table::setorder(outcol, i, j)
                     outcol
                   },
                   chunks = chunks,
+                  data = data,
                   column_specs = column_specs,
                   validateColumn = validateColumn
                 )
@@ -346,7 +345,7 @@ format_spec = R6Class("format_spec",
           })),
           "column" = {
             out = data.table::rbindlist(lapply(1:ncol(data), function(j) {
-              validateColumn(x = data, column = data[[j]], spec = column_specs[[j]])
+              validateColumn(x = data, column = data[[j]], spec = column_specs[[j]], row_indices = row_indices)
             }))
             data.table::setorder(out, i, j)
             out
@@ -367,17 +366,13 @@ format_spec = R6Class("format_spec",
     },
     
     #'@description Applies data validation
-    #'@param data object of class \link{data.frame} or \link[tibble]{tibble}
+    #'@param data object of class \link{data.frame}, \link[tibble]{tibble}, or \link[data.table]{data.table}
     #'@param mode validation mode, either "column" (default) or "pair"
     #'@param parallel whether the validation should be run as parallel (default \code{FALSE})
     #'@param ... any other arg
     #'@return an object of class \link{data.frame}
     validate = function(data, mode = c("column","pair"), parallel = FALSE, ...){
       mode = match.arg(mode)
-      
-      if(tibble::is_tibble(data)){
-        data = as.data.frame(data)
-      }
       
       #1. check structure
       structure_report = self$validateStructure(data)

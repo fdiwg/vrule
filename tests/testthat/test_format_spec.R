@@ -57,6 +57,63 @@ test_that("validate 1 row with format spec1",{
   format$validate(dat)
 })
 
+test_that("format validation supports data frames, tibbles, and data tables",{
+  format = vrule::format_spec$new(obj = list(
+    column_specs = list(
+      list(
+        name = "value",
+        rules = list(list(vrule = "raw_codelist", args = list(ref_values = "valid")))
+      )
+    )
+  ))
+  data = data.frame(value = c("valid", "invalid", "invalid"), unused = 1:3)
+  inputs = list(
+    data.frame = data,
+    data.table = data.table::as.data.table(data)
+  )
+  if(requireNamespace("tibble", quietly = TRUE)){
+    inputs$tibble = tibble::as_tibble(data)
+  }
+
+  for(mode in c("column", "pair")){
+    reports = lapply(inputs, function(input){
+      format$validate(input, mode = mode)
+    })
+    expected_error_rows = as.integer(reports[[1]]$i[reports[[1]]$type == "ERROR"])
+    expect_equal(expected_error_rows, c(2L, 3L))
+    for(report in reports[-1]){
+      expect_equal(as.data.frame(report), as.data.frame(reports[[1]]))
+      expect_equal(as.integer(report$i[report$type == "ERROR"]), c(2L, 3L))
+    }
+  }
+})
+
+test_that("series duplicate checks support data tables",{
+  format = vrule::format_spec$new(obj = list(
+    type = "series",
+    column_specs = list(
+      list(name = "id", dimension = TRUE),
+      list(name = "value")
+    )
+  ))
+  data = data.frame(id = c("a", "a"), value = c(1, 2), unused = c(TRUE, FALSE))
+  inputs = list(
+    data.frame = data,
+    data.table = data.table::as.data.table(data)
+  )
+  if(requireNamespace("tibble", quietly = TRUE)){
+    inputs$tibble = tibble::as_tibble(data)
+  }
+
+  reports = lapply(inputs, format$validate)
+  for(report in reports){
+    expect_equal(as.integer(report$i[report$rule == "Duplicate series"]), 2L)
+  }
+  for(report in reports[-1]){
+    expect_equal(as.data.frame(report), as.data.frame(reports[[1]]))
+  }
+})
+
 test_that("decode format spec - benchmarking",{
   # format = vrule::format_spec$new(
   #   json = jsonlite::read_json("https://raw.githubusercontent.com/fdiwg/fdi-formats/main/cwp_rh_generic_gta_taskII.json")
