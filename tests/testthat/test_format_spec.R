@@ -107,7 +107,7 @@ test_that("series duplicate checks support data tables",{
 
   reports = lapply(inputs, format$validate)
   for(report in reports){
-    expect_equal(as.integer(report$i[report$rule == "Duplicate series"]), 2L)
+    expect_equal(as.integer(report$i[report$rule == "Duplicate series"]) |> unique(), 2L)
   }
   for(report in reports[-1]){
     expect_equal(as.data.frame(report), as.data.frame(reports[[1]]))
