@@ -2,22 +2,20 @@
 
 vrule_operator_or
 
-vrule_operator_or
-
 ## Super classes
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\>
-[`vrule::vrule_operator_binary`](https://fdiwg.github.io/vrule/reference/vrule_operator_binary.md)
+[`vrule_operator_binary`](https://fdiwg.github.io/vrule/reference/vrule_operator_binary.md)
 -\>
-[`vrule::vrule_operator_logical`](https://fdiwg.github.io/vrule/reference/vrule_operator_logical.md)
+[`vrule_operator_logical`](https://fdiwg.github.io/vrule/reference/vrule_operator_logical.md)
 -\> `vrule_operator_or`
 
 ## Methods
 
 ### Public methods
 
-- [`vrule_operator_or$new()`](#method-vrule_operator_or-new)
+- [`vrule_operator_or$new()`](#method-vrule_operator_or-initialize)
 
 - [`vrule_operator_or$validate()`](#method-vrule_operator_or-validate)
 
@@ -25,13 +23,13 @@ vrule_operator_or
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_operator_or$new()`
 
 Initializes a logical OR operator validation rule
 
@@ -47,7 +45,7 @@ Initializes a logical OR operator validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_operator_or$validate()`
 
 Method to validate data
 
@@ -72,7 +70,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_operator_or$clone()`
 
 The objects of this class are cloneable with this method.
 

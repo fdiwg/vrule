@@ -2,13 +2,11 @@
 
 vrule_mapping
 
-vrule_mapping
-
 ## Super classes
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\>
-[`vrule::vrule_abstract_complex`](https://fdiwg.github.io/vrule/reference/vrule_abstract_complex.md)
+[`vrule_abstract_complex`](https://fdiwg.github.io/vrule/reference/vrule_abstract_complex.md)
 -\> `vrule_mapping`
 
 ## Public fields
@@ -45,7 +43,7 @@ vrule_mapping
 
 ### Public methods
 
-- [`vrule_mapping$new()`](#method-vrule_mapping-new)
+- [`vrule_mapping$new()`](#method-vrule_mapping-initialize)
 
 - [`vrule_mapping$validate()`](#method-vrule_mapping-validate)
 
@@ -53,13 +51,13 @@ vrule_mapping
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_mapping$new()`
 
 Initializes a mapping-based validation rule
 
@@ -102,7 +100,7 @@ Initializes a mapping-based validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_mapping$validate()`
 
 Abstract method to validate data
 
@@ -127,7 +125,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_mapping$clone()`
 
 The objects of this class are cloneable with this method.
 

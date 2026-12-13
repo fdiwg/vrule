@@ -2,11 +2,9 @@
 
 vrule_operator_binary
 
-vrule_operator_binary
-
 ## Super class
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\> `vrule_operator_binary`
 
 ## Public fields
@@ -23,7 +21,7 @@ vrule_operator_binary
 
 ### Public methods
 
-- [`vrule_operator_binary$new()`](#method-vrule_operator_binary-new)
+- [`vrule_operator_binary$new()`](#method-vrule_operator_binary-initialize)
 
 - [`vrule_operator_binary$validate()`](#method-vrule_operator_binary-validate)
 
@@ -31,13 +29,13 @@ vrule_operator_binary
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_operator_binary$new()`
 
 Initializes a binary operator validation rule
 
@@ -61,7 +59,7 @@ Initializes a binary operator validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_operator_binary$validate()`
 
 Method to validate data
 
@@ -86,7 +84,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_operator_binary$clone()`
 
 The objects of this class are cloneable with this method.
 

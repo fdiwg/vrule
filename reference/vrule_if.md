@@ -2,13 +2,11 @@
 
 vrule_if
 
-vrule_if
-
 ## Super classes
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\>
-[`vrule::vrule_abstract_complex`](https://fdiwg.github.io/vrule/reference/vrule_abstract_complex.md)
+[`vrule_abstract_complex`](https://fdiwg.github.io/vrule/reference/vrule_abstract_complex.md)
 -\> `vrule_if`
 
 ## Public fields
@@ -29,7 +27,7 @@ vrule_if
 
 ### Public methods
 
-- [`vrule_if$new()`](#method-vrule_if-new)
+- [`vrule_if$new()`](#method-vrule_if-initialize)
 
 - [`vrule_if$validate()`](#method-vrule_if-validate)
 
@@ -37,13 +35,13 @@ vrule_if
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_if$new()`
 
 Initializes a conditionnal validation rule
 
@@ -71,7 +69,7 @@ Initializes a conditionnal validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_if$validate()`
 
 Abstract method to validate data
 
@@ -96,7 +94,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_if$clone()`
 
 The objects of this class are cloneable with this method.
 

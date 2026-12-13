@@ -20,6 +20,8 @@
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_abstract_simple.html</loc></url>
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_character.html</loc></url>
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_codelist.html</loc></url>
+<url><loc>https://fdiwg.github.io/vrule/reference/vrule_codelist_R.html</loc></url>
+<url><loc>https://fdiwg.github.io/vrule/reference/vrule_coordinate.html</loc></url>
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_cross_column.html</loc></url>
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_datatype.html</loc></url>
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_date.html</loc></url>
@@ -30,6 +32,7 @@
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_double.html</loc></url>
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_if.html</loc></url>
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_integer.html</loc></url>
+<url><loc>https://fdiwg.github.io/vrule/reference/vrule_iso8601_minute.html</loc></url>
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_logical.html</loc></url>
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_mapping.html</loc></url>
 <url><loc>https://fdiwg.github.io/vrule/reference/vrule_max.html</loc></url>

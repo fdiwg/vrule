@@ -2,26 +2,20 @@
 
 vrule_min
 
-vrule_min
-
-## Details
-
-vrule_min
-
 ## Super classes
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\>
-[`vrule::vrule_operator_binary`](https://fdiwg.github.io/vrule/reference/vrule_operator_binary.md)
+[`vrule_operator_binary`](https://fdiwg.github.io/vrule/reference/vrule_operator_binary.md)
 -\>
-[`vrule::vrule_operator_relational`](https://fdiwg.github.io/vrule/reference/vrule_operator_relational.md)
+[`vrule_operator_relational`](https://fdiwg.github.io/vrule/reference/vrule_operator_relational.md)
 -\> `vrule_min`
 
 ## Methods
 
 ### Public methods
 
-- [`vrule_min$new()`](#method-vrule_min-new)
+- [`vrule_min$new()`](#method-vrule_min-initialize)
 
 - [`vrule_min$validate()`](#method-vrule_min-validate)
 
@@ -29,13 +23,13 @@ vrule_min
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_min$new()`
 
 Initializes a min threshold validation rule
 
@@ -55,7 +49,7 @@ Initializes a min threshold validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_min$validate()`
 
 Validates data based on a min threshold
 
@@ -80,7 +74,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_min$clone()`
 
 The objects of this class are cloneable with this method.
 

@@ -2,13 +2,11 @@
 
 vrule_datatype
 
-vrule_datatype
-
 ## Super classes
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\>
-[`vrule::vrule_abstract_simple`](https://fdiwg.github.io/vrule/reference/vrule_abstract_simple.md)
+[`vrule_abstract_simple`](https://fdiwg.github.io/vrule/reference/vrule_abstract_simple.md)
 -\> `vrule_datatype`
 
 ## Public fields
@@ -25,7 +23,7 @@ vrule_datatype
 
 ### Public methods
 
-- [`vrule_datatype$new()`](#method-vrule_datatype-new)
+- [`vrule_datatype$new()`](#method-vrule_datatype-initialize)
 
 - [`vrule_datatype$validate()`](#method-vrule_datatype-validate)
 
@@ -33,13 +31,13 @@ vrule_datatype
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_datatype$new()`
 
 Initializes a data type validation rule
 
@@ -63,7 +61,7 @@ Initializes a data type validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_datatype$validate()`
 
 Abstract method to validate data
 
@@ -88,7 +86,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_datatype$clone()`
 
 The objects of this class are cloneable with this method.
 

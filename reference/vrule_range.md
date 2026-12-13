@@ -2,17 +2,11 @@
 
 vrule_range
 
-vrule_range
-
-## Details
-
-vrule_range
-
 ## Super classes
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\>
-[`vrule::vrule_abstract_simple`](https://fdiwg.github.io/vrule/reference/vrule_abstract_simple.md)
+[`vrule_abstract_simple`](https://fdiwg.github.io/vrule/reference/vrule_abstract_simple.md)
 -\> `vrule_range`
 
 ## Public fields
@@ -29,7 +23,7 @@ vrule_range
 
 ### Public methods
 
-- [`vrule_range$new()`](#method-vrule_range-new)
+- [`vrule_range$new()`](#method-vrule_range-initialize)
 
 - [`vrule_range$validate()`](#method-vrule_range-validate)
 
@@ -37,13 +31,13 @@ vrule_range
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_range$new()`
 
 Initializes a range validation rule
 
@@ -67,7 +61,7 @@ Initializes a range validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_range$validate()`
 
 Validates data based on a range
 
@@ -92,7 +86,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_range$clone()`
 
 The objects of this class are cloneable with this method.
 

@@ -2,24 +2,22 @@
 
 vrule_date
 
-vrule_date
-
 ## Super classes
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\>
-[`vrule::vrule_abstract_simple`](https://fdiwg.github.io/vrule/reference/vrule_abstract_simple.md)
+[`vrule_abstract_simple`](https://fdiwg.github.io/vrule/reference/vrule_abstract_simple.md)
 -\>
-[`vrule::vrule_datatype`](https://fdiwg.github.io/vrule/reference/vrule_datatype.md)
+[`vrule_datatype`](https://fdiwg.github.io/vrule/reference/vrule_datatype.md)
 -\>
-[`vrule::vrule_character`](https://fdiwg.github.io/vrule/reference/vrule_character.md)
+[`vrule_character`](https://fdiwg.github.io/vrule/reference/vrule_character.md)
 -\> `vrule_date`
 
 ## Methods
 
 ### Public methods
 
-- [`vrule_date$new()`](#method-vrule_date-new)
+- [`vrule_date$new()`](#method-vrule_date-initialize)
 
 - [`vrule_date$validate()`](#method-vrule_date-validate)
 
@@ -27,13 +25,13 @@ vrule_date
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_date$new()`
 
 Initializes a date validation rule
 
@@ -53,7 +51,7 @@ Initializes a date validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_date$validate()`
 
 Validates a date
 
@@ -78,7 +76,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_date$clone()`
 
 The objects of this class are cloneable with this method.
 

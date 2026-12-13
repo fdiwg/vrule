@@ -2,26 +2,20 @@
 
 vrule_date_max
 
-vrule_date_max
-
-## Details
-
-vrule_date_max
-
 ## Super classes
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\>
-[`vrule::vrule_operator_binary`](https://fdiwg.github.io/vrule/reference/vrule_operator_binary.md)
+[`vrule_operator_binary`](https://fdiwg.github.io/vrule/reference/vrule_operator_binary.md)
 -\>
-[`vrule::vrule_operator_relational`](https://fdiwg.github.io/vrule/reference/vrule_operator_relational.md)
+[`vrule_operator_relational`](https://fdiwg.github.io/vrule/reference/vrule_operator_relational.md)
 -\> `vrule_date_max`
 
 ## Methods
 
 ### Public methods
 
-- [`vrule_date_max$new()`](#method-vrule_date_max-new)
+- [`vrule_date_max$new()`](#method-vrule_date_max-initialize)
 
 - [`vrule_date_max$validate()`](#method-vrule_date_max-validate)
 
@@ -29,13 +23,13 @@ vrule_date_max
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_date_max$new()`
 
 Initializes a date max validation rule
 
@@ -55,7 +49,7 @@ Initializes a date max validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_date_max$validate()`
 
 Validates data based on a max date threshold
 
@@ -80,7 +74,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_date_max$clone()`
 
 The objects of this class are cloneable with this method.
 

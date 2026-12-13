@@ -2,18 +2,16 @@
 
 vrule_abstract_complex
 
-vrule_abstract_complex
-
 ## Super class
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\> `vrule_abstract_complex`
 
 ## Methods
 
 ### Public methods
 
-- [`vrule_abstract_complex$new()`](#method-vrule_abstract_complex-new)
+- [`vrule_abstract_complex$new()`](#method-vrule_abstract_complex-initialize)
 
 - [`vrule_abstract_complex$validate()`](#method-vrule_abstract_complex-validate)
 
@@ -21,13 +19,13 @@ vrule_abstract_complex
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_abstract_complex$new()`
 
 Initializes an abstract complex validation rule
 
@@ -43,7 +41,7 @@ Initializes an abstract complex validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_abstract_complex$validate()`
 
 Abstract method to validate data
 
@@ -68,7 +66,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_abstract_complex$clone()`
 
 The objects of this class are cloneable with this method.
 

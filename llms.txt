@@ -37,6 +37,11 @@ R package for validating data according to business validation rules
   : vrule_character
 - [`vrule_codelist`](https://fdiwg.github.io/vrule/reference/vrule_codelist.md)
   : vrule_codelist
+- [`vrule_codelist_R`](https://fdiwg.github.io/vrule/reference/vrule_codelist_R.md)
+  : Validate against values from an R package
+- [`vrule_coordinate`](https://fdiwg.github.io/vrule/reference/vrule_coordinate.md)
+  [`vrule_coordinates`](https://fdiwg.github.io/vrule/reference/vrule_coordinate.md)
+  : vrule_coordinates
 - [`vrule_cross_column`](https://fdiwg.github.io/vrule/reference/vrule_cross_column.md)
   : vrule_cross_column
 - [`vrule_datatype`](https://fdiwg.github.io/vrule/reference/vrule_datatype.md)
@@ -57,6 +62,8 @@ R package for validating data according to business validation rules
   vrule_if
 - [`vrule_integer`](https://fdiwg.github.io/vrule/reference/vrule_integer.md)
   : vrule_integer
+- [`vrule_iso8601_minute`](https://fdiwg.github.io/vrule/reference/vrule_iso8601_minute.md)
+  : Validate an ISO 8601 UTC datetime to minute precision
 - [`vrule_logical`](https://fdiwg.github.io/vrule/reference/vrule_logical.md)
   : vrule_logical
 - [`vrule_mapping`](https://fdiwg.github.io/vrule/reference/vrule_mapping.md)

@@ -2,13 +2,11 @@
 
 vrule_cross_column
 
-vrule_cross_column
-
 ## Super classes
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\>
-[`vrule::vrule_abstract_complex`](https://fdiwg.github.io/vrule/reference/vrule_abstract_complex.md)
+[`vrule_abstract_complex`](https://fdiwg.github.io/vrule/reference/vrule_abstract_complex.md)
 -\> `vrule_cross_column`
 
 ## Public fields
@@ -25,7 +23,7 @@ vrule_cross_column
 
 ### Public methods
 
-- [`vrule_cross_column$new()`](#method-vrule_cross_column-new)
+- [`vrule_cross_column$new()`](#method-vrule_cross_column-initialize)
 
 - [`vrule_cross_column$validate()`](#method-vrule_cross_column-validate)
 
@@ -33,13 +31,13 @@ vrule_cross_column
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_cross_column$new()`
 
 Initializes a cross-column check validation rule
 
@@ -63,7 +61,7 @@ Initializes a cross-column check validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_cross_column$validate()`
 
 Abstract method to validate data
 
@@ -88,7 +86,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_cross_column$clone()`
 
 The objects of this class are cloneable with this method.
 

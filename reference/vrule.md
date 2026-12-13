@@ -19,5 +19,8 @@ Useful links:
 
 Authors:
 
+- Emmanuel Blondel <emmanuel.blondel@fao.org>
+  ([ORCID](https://orcid.org/0000-0002-5870-5762))
+
 - Alexandre Bennici <alexandre.bennici@fao.org>
   ([ORCID](https://orcid.org/0000-0003-2160-3487))

@@ -2,13 +2,11 @@
 
 Abstract validation rule
 
-Abstract validation rule
-
 ## Methods
 
 ### Public methods
 
-- [`vrule_abstract$new()`](#method-vrule_abstract-new)
+- [`vrule_abstract$new()`](#method-vrule_abstract-initialize)
 
 - [`vrule_abstract$validate()`](#method-vrule_abstract-validate)
 
@@ -22,7 +20,7 @@ Abstract validation rule
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_abstract$new()`
 
 Initializes an abstract validation rule
 
@@ -42,7 +40,7 @@ Initializes an abstract validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_abstract$validate()`
 
 Abstract method to validate data
 
@@ -67,7 +65,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `getType()`
+### `vrule_abstract$getType()`
 
 Get validation type
 
@@ -81,7 +79,7 @@ Get validation type
 
 ------------------------------------------------------------------------
 
-### Method `getCategory()`
+### `vrule_abstract$getCategory()`
 
 Get validation rule category
 
@@ -95,7 +93,7 @@ the validation rule category
 
 ------------------------------------------------------------------------
 
-### Method `getName()`
+### `vrule_abstract$getName()`
 
 Get validation rule name
 
@@ -109,7 +107,7 @@ the validation rule name
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_abstract$clone()`
 
 The objects of this class are cloneable with this method.
 

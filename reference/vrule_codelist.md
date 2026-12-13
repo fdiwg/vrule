@@ -2,13 +2,11 @@
 
 vrule_codelist
 
-vrule_codelist
-
 ## Super classes
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\>
-[`vrule::vrule_abstract_simple`](https://fdiwg.github.io/vrule/reference/vrule_abstract_simple.md)
+[`vrule_abstract_simple`](https://fdiwg.github.io/vrule/reference/vrule_abstract_simple.md)
 -\> `vrule_codelist`
 
 ## Public fields
@@ -45,7 +43,7 @@ vrule_codelist
 
 ### Public methods
 
-- [`vrule_codelist$new()`](#method-vrule_codelist-new)
+- [`vrule_codelist$new()`](#method-vrule_codelist-initialize)
 
 - [`vrule_codelist$validate()`](#method-vrule_codelist-validate)
 
@@ -53,13 +51,13 @@ vrule_codelist
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_codelist$new()`
 
 Initializes a codelist validation rule
 
@@ -102,7 +100,7 @@ Initializes a codelist validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_codelist$validate()`
 
 Validates value with a codelist validation rule
 
@@ -127,7 +125,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_codelist$clone()`
 
 The objects of this class are cloneable with this method.
 

@@ -2,8 +2,6 @@
 
 format_spec
 
-format_spec
-
 ## Public fields
 
 - `name`:
@@ -30,7 +28,7 @@ format_spec
 
 ### Public methods
 
-- [`format_spec$new()`](#method-format_spec-new)
+- [`format_spec$new()`](#method-format_spec-initialize)
 
 - [`format_spec$setName()`](#method-format_spec-setName)
 
@@ -72,7 +70,7 @@ format_spec
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `format_spec$new()`
 
 Initializes a format specification from a JSON list object
 
@@ -97,7 +95,7 @@ Initializes a format specification from a JSON list object
 
 ------------------------------------------------------------------------
 
-### Method `setName()`
+### `format_spec$setName()`
 
 Set name
 
@@ -113,7 +111,7 @@ Set name
 
 ------------------------------------------------------------------------
 
-### Method `setURN()`
+### `format_spec$setURN()`
 
 Set URN
 
@@ -129,7 +127,7 @@ Set URN
 
 ------------------------------------------------------------------------
 
-### Method `setTitle()`
+### `format_spec$setTitle()`
 
 Set title
 
@@ -145,7 +143,7 @@ Set title
 
 ------------------------------------------------------------------------
 
-### Method `setType()`
+### `format_spec$setType()`
 
 Set type
 
@@ -161,7 +159,7 @@ Set type
 
 ------------------------------------------------------------------------
 
-### Method `addColumnSpec()`
+### `format_spec$addColumnSpec()`
 
 Adds a column specification
 
@@ -178,7 +176,7 @@ Adds a column specification
 
 ------------------------------------------------------------------------
 
-### Method `getColumnSpecByName()`
+### `format_spec$getColumnSpecByName()`
 
 Get column specification by name
 
@@ -200,7 +198,7 @@ or `NULL` if no column specification is found
 
 ------------------------------------------------------------------------
 
-### Method `getColumnSpecByURN()`
+### `format_spec$getColumnSpecByURN()`
 
 Get column specification by URN
 
@@ -222,7 +220,7 @@ or `NULL` if no column specification is found
 
 ------------------------------------------------------------------------
 
-### Method `getColumnSpecByAlias()`
+### `format_spec$getColumnSpecByAlias()`
 
 Get column specification by alias
 
@@ -244,7 +242,7 @@ or `NULL` if no column specification is found
 
 ------------------------------------------------------------------------
 
-### Method `getColumnSpec()`
+### `format_spec$getColumnSpec()`
 
 Get column specification
 
@@ -266,7 +264,7 @@ or `NULL` if no column specification is found
 
 ------------------------------------------------------------------------
 
-### Method `validateStructure()`
+### `format_spec$validateStructure()`
 
 Applies data structure validation
 
@@ -289,7 +287,7 @@ if any data structure validation issue is found (ERROR or WARNING), or
 
 ------------------------------------------------------------------------
 
-### Method `validateSeries()`
+### `format_spec$validateSeries()`
 
 Applies data series validation
 
@@ -312,7 +310,7 @@ if any data series validation issue is found (ERROR or WARNING), or
 
 ------------------------------------------------------------------------
 
-### Method `validateContent()`
+### `format_spec$validateContent()`
 
 Applies data content validation
 
@@ -350,7 +348,7 @@ an object of class [data.frame](https://rdrr.io/r/base/data.frame.html)
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `format_spec$validate()`
 
 Applies data validation
 
@@ -383,7 +381,7 @@ an object of class [data.frame](https://rdrr.io/r/base/data.frame.html)
 
 ------------------------------------------------------------------------
 
-### Method `display_as_handsontable()`
+### `format_spec$display_as_handsontable()`
 
 Display data and validation report as Handsontable
 
@@ -412,7 +410,7 @@ an object of class
 
 ------------------------------------------------------------------------
 
-### Method `validate_and_display_as_handsontable()`
+### `format_spec$validate_and_display_as_handsontable()`
 
 Applies data validation
 
@@ -456,7 +454,7 @@ an object of class
 
 ------------------------------------------------------------------------
 
-### Method `standardizeStructure()`
+### `format_spec$standardizeStructure()`
 
 Standardize structure
 
@@ -480,7 +478,7 @@ the standardized data structure
 
 ------------------------------------------------------------------------
 
-### Method `standardizeContent()`
+### `format_spec$standardizeContent()`
 
 Standardize content
 
@@ -500,7 +498,7 @@ the standardized data
 
 ------------------------------------------------------------------------
 
-### Method `createTemplate()`
+### `format_spec$createTemplate()`
 
 Creates template based on the format specification, including a template
 structure and eventual reference data files (codelists)
@@ -525,7 +523,7 @@ the path of the output template (as ZIP file)
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `format_spec$clone()`
 
 The objects of this class are cloneable with this method.
 

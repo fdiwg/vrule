@@ -2,22 +2,20 @@
 
 vrule_double
 
-vrule_double
-
 ## Super classes
 
-[`vrule::vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
+[`vrule_abstract`](https://fdiwg.github.io/vrule/reference/vrule_abstract.md)
 -\>
-[`vrule::vrule_abstract_simple`](https://fdiwg.github.io/vrule/reference/vrule_abstract_simple.md)
+[`vrule_abstract_simple`](https://fdiwg.github.io/vrule/reference/vrule_abstract_simple.md)
 -\>
-[`vrule::vrule_datatype`](https://fdiwg.github.io/vrule/reference/vrule_datatype.md)
+[`vrule_datatype`](https://fdiwg.github.io/vrule/reference/vrule_datatype.md)
 -\> `vrule_double`
 
 ## Methods
 
 ### Public methods
 
-- [`vrule_double$new()`](#method-vrule_double-new)
+- [`vrule_double$new()`](#method-vrule_double-initialize)
 
 - [`vrule_double$validate()`](#method-vrule_double-validate)
 
@@ -25,13 +23,13 @@ vrule_double
 
 Inherited methods
 
-- [`vrule::vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
-- [`vrule::vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
-- [`vrule::vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
+- [`vrule_abstract$getCategory()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getCategory)
+- [`vrule_abstract$getName()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getName)
+- [`vrule_abstract$getType()`](https://fdiwg.github.io/vrule/reference/vrule_abstract.html#method-getType)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_double$new()`
 
 Initializes a double data validation rule
 
@@ -51,7 +49,7 @@ Initializes a double data validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `vrule_double$validate()`
 
 Method to validate data
 
@@ -76,7 +74,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_double$clone()`
 
 The objects of this class are cloneable with this method.
 

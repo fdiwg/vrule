@@ -2,8 +2,6 @@
 
 column_spec
 
-column_spec
-
 ## Public fields
 
 - `name`:
@@ -34,7 +32,7 @@ column_spec
 
 ### Public methods
 
-- [`column_spec$new()`](#method-column_spec-new)
+- [`column_spec$new()`](#method-column_spec-initialize)
 
 - [`column_spec$setName()`](#method-column_spec-setName)
 
@@ -56,7 +54,7 @@ column_spec
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `column_spec$new()`
 
 Initializes a column specification
 
@@ -72,7 +70,7 @@ Initializes a column specification
 
 ------------------------------------------------------------------------
 
-### Method `setName()`
+### `column_spec$setName()`
 
 set name
 
@@ -88,7 +86,7 @@ set name
 
 ------------------------------------------------------------------------
 
-### Method `setURN()`
+### `column_spec$setURN()`
 
 set URN
 
@@ -104,7 +102,7 @@ set URN
 
 ------------------------------------------------------------------------
 
-### Method `isDimension()`
+### `column_spec$isDimension()`
 
 Set if the column is a dimension
 
@@ -120,7 +118,7 @@ Set if the column is a dimension
 
 ------------------------------------------------------------------------
 
-### Method `setAliases()`
+### `column_spec$setAliases()`
 
 Set aliases
 
@@ -136,7 +134,7 @@ Set aliases
 
 ------------------------------------------------------------------------
 
-### Method `setRequired()`
+### `column_spec$setRequired()`
 
 Set if the column is required
 
@@ -152,7 +150,7 @@ Set if the column is required
 
 ------------------------------------------------------------------------
 
-### Method `addRule()`
+### `column_spec$addRule()`
 
 Adds a validation rule
 
@@ -168,7 +166,7 @@ Adds a validation rule
 
 ------------------------------------------------------------------------
 
-### Method `validate()`
+### `column_spec$validate()`
 
 Method to validate column data
 
@@ -193,7 +191,7 @@ a validation report, object of class
 
 ------------------------------------------------------------------------
 
-### Method `hasCodelist()`
+### `column_spec$hasCodelist()`
 
 Indicates if column specification includes a codelist validation rule
 
@@ -207,7 +205,7 @@ Indicates if column specification includes a codelist validation rule
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `column_spec$clone()`
 
 The objects of this class are cloneable with this method.
 

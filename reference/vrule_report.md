@@ -2,8 +2,6 @@
 
 vrule_report
 
-vrule_report
-
 ## Public fields
 
 - `valid`:
@@ -18,13 +16,13 @@ vrule_report
 
 ### Public methods
 
-- [`vrule_report$new()`](#method-vrule_report-new)
+- [`vrule_report$new()`](#method-vrule_report-initialize)
 
 - [`vrule_report$clone()`](#method-vrule_report-clone)
 
 ------------------------------------------------------------------------
 
-### Method `new()`
+### `vrule_report$new()`
 
 Initializes a validation report
 
@@ -44,7 +42,7 @@ Initializes a validation report
 
 ------------------------------------------------------------------------
 
-### Method `clone()`
+### `vrule_report$clone()`
 
 The objects of this class are cloneable with this method.
 
