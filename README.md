@@ -1,6 +1,11 @@
 # vrule
 
-`vrule` is an R package for validating data against business rules. It can check a data frame's structure and values, and returns a report for any validation issues.
+[![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![Build Status](https://github.com/fdiwg/vrule/actions/workflows/r-cmd-check.yml/badge.svg?branch=main)](https://github.com/fdiwg/vrule/actions/workflows/r-cmd-check.yml)
+[![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/vrule)](https://cran.r-project.org/package=vrule)
+[![Github_Status_Badge](https://img.shields.io/badge/Github-0.1.20261119-blue.svg)](https://github.com/fdiwg/vrule)
+
+`vrule` is an R package for validating tabular data against business validation rules. It can check a data frame's structure and values, and returns a report for any validation issues. A list of business validation rules is embedded in the package and is expected to be extended.
 
 ## Installation
 
@@ -13,48 +18,14 @@ remotes::install_github("fdiwg/vrule")
 
 ## Quick start
 
-Define a format specification, attach rules to its columns, and validate a data frame:
+To use `vrule`, you should start by defining a _format specification_ with the `format_spec` class. The `vrule` package is developed with an object-oriented approach using [R6](https://cran.r-project.org/package=R6) R package. To create the _format specification_ object, the `$new(...)` method should be used.
+
+The code below shows the overall business logic how a tabular data set can be validated against a series of business validation rules, by defining a list of column specifications that describe the structure of the tabular data set you want to analyze.
 
 ```r
-library(vrule)
-
-spec <- format_spec$new(obj = list(
-  name = "People",
-  column_specs = list(
-    list(
-      name = "id",
-      required = TRUE,
-      rules = list(list(vrule = "integer"))
-    ),
-    list(
-      name = "age",
-      required = TRUE,
-      rules = list(
-        list(vrule = "integer"),
-        list(vrule = "range", args = list(minValue = 0, maxValue = 120))
-      )
-    )
-  )
-))
-
-data <- data.frame(id = c(1, 2), age = c(25, -1))
-report <- spec$validate(data)
-
-if (nrow(report) == 0) {
-  message("Data is valid")
-} else {
-  print(report)
-}
+TBD
 ```
 
-The report identifies the row, column, rule, severity (`ERROR` or `WARNING`), and message for each issue. `format_spec` can also read a specification from a JSON or YAML file with `format_spec$new(file = "format.yml")`.
-
-## Features
-
-- Check required columns and report unrecognized columns.
-- Validate values with type, threshold, range, date, and codelist rules.
-- Apply conditional and cross-column rules, combine rules with logical operators, and validate series for duplicate dimension values.
-- Validate large data in column or row/column-pair mode, with optional parallel execution.
-- Create an interactive Handsontable view with `spec$validate_and_display_as_handsontable(data)`.
+## Package reference
 
 See the [package reference](https://fdiwg.github.io/vrule/) for the full list of rules and options.
