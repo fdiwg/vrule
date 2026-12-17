@@ -77,9 +77,19 @@ column_spec <- R6Class("column_spec",
      #'@description Method to validate column data
      #'@param values values
      #'@param rows rows
+     #'@param row_indices original row indices corresponding to \code{rows}
      #'@return a validation report, object of class \link{vrule_report}
-     validate = function(values, rows){
+     validate = function(values, rows, row_indices = NULL){
        if(length(self$rules)>0){
+         if(is.null(row_indices)){
+           row_indices = suppressWarnings(as.integer(row.names(rows)))
+           if(length(row_indices) != nrow(rows) || anyNA(row_indices)){
+             row_indices = seq_len(nrow(rows))
+           }
+         }
+         if(length(row_indices) != nrow(rows)){
+           stop("'row_indices' must have one value for each row in 'rows'", call. = FALSE)
+         }
          the_rule = if(length(self$rules)>1){
            do.call(vrule_operator_and$new, self$rules)
          }else{
@@ -92,7 +102,7 @@ column_spec <- R6Class("column_spec",
            if(nrow(rep$report)==0){
              report = NULL
            }else{
-             ii = as.integer(row.names(rows))
+             ii = row_indices[1]
              report = cbind(
                i = ii, j = j,
                row = paste("Row",ii),
@@ -105,7 +115,7 @@ column_spec <- R6Class("column_spec",
            report =  do.call("rbind", lapply(1:length(values), function(i){
              rep = the_rule$validate(value = values[[i]], row = rows[i,])
              if(nrow(rep$report)==0) return(NULL)
-             ii = as.integer(row.names(rows[i,]))
+             ii = row_indices[i]
              cbind(
                i = ii, j = j,
                row = paste("Row",ii),

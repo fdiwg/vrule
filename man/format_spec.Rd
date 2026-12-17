@@ -264,7 +264,7 @@ format_spec
   \subsection{Arguments}{
     \if{html}{\out{<div class="arguments">}}
     \describe{
-      \item{\code{data}}{object of class \link{data.frame} or \link[tibble]{tibble}}
+      \item{\code{data}}{object of class \link{data.frame}, \link[tibble]{tibble}, or \link[data.table]{data.table}}
     }
     \if{html}{\out{</div>}}
   }
@@ -286,7 +286,7 @@ format_spec
   \subsection{Arguments}{
     \if{html}{\out{<div class="arguments">}}
     \describe{
-      \item{\code{data}}{object of class \link{data.frame} or \link[tibble]{tibble}}
+      \item{\code{data}}{object of class \link{data.frame}, \link[tibble]{tibble}, or \link[data.table]{data.table}}
     }
     \if{html}{\out{</div>}}
   }
@@ -313,7 +313,7 @@ format_spec
   \subsection{Arguments}{
     \if{html}{\out{<div class="arguments">}}
     \describe{
-      \item{\code{data}}{object of class \link{data.frame} or \link[tibble]{tibble}}
+      \item{\code{data}}{object of class \link{data.frame}, \link[tibble]{tibble}, or \link[data.table]{data.table}}
       \item{\code{mode}}{validation mode, either "column" (default) or "pair"}
       \item{\code{parallel}}{whether the validation should be run as parallel (default \code{FALSE})}
       \item{\code{...}}{any other arg}
@@ -338,7 +338,7 @@ format_spec
   \subsection{Arguments}{
     \if{html}{\out{<div class="arguments">}}
     \describe{
-      \item{\code{data}}{object of class \link{data.frame} or \link[tibble]{tibble}}
+      \item{\code{data}}{object of class \link{data.frame}, \link[tibble]{tibble}, or \link[data.table]{data.table}}
       \item{\code{mode}}{validation mode, either "column" (default) or "pair"}
       \item{\code{parallel}}{whether the validation should be run as parallel (default \code{FALSE})}
       \item{\code{...}}{any other arg}
