@@ -276,8 +276,9 @@ Applies data structure validation
 
 - `data`:
 
-  object of class [data.frame](https://rdrr.io/r/base/data.frame.html)
-  or [tibble](https://tibble.tidyverse.org/reference/tibble.html)
+  object of class [data.frame](https://rdrr.io/r/base/data.frame.html),
+  [tibble](https://tibble.tidyverse.org/reference/tibble.html), or
+  [data.table](https://rdrr.io/pkg/data.table/man/data.table.html)
 
 #### Returns
 
@@ -299,8 +300,9 @@ Applies data series validation
 
 - `data`:
 
-  object of class [data.frame](https://rdrr.io/r/base/data.frame.html)
-  or [tibble](https://tibble.tidyverse.org/reference/tibble.html)
+  object of class [data.frame](https://rdrr.io/r/base/data.frame.html),
+  [tibble](https://tibble.tidyverse.org/reference/tibble.html), or
+  [data.table](https://rdrr.io/pkg/data.table/man/data.table.html)
 
 #### Returns
 
@@ -327,8 +329,9 @@ Applies data content validation
 
 - `data`:
 
-  object of class [data.frame](https://rdrr.io/r/base/data.frame.html)
-  or [tibble](https://tibble.tidyverse.org/reference/tibble.html)
+  object of class [data.frame](https://rdrr.io/r/base/data.frame.html),
+  [tibble](https://tibble.tidyverse.org/reference/tibble.html), or
+  [data.table](https://rdrr.io/pkg/data.table/man/data.table.html)
 
 - `mode`:
 
@@ -360,8 +363,9 @@ Applies data validation
 
 - `data`:
 
-  object of class [data.frame](https://rdrr.io/r/base/data.frame.html)
-  or [tibble](https://tibble.tidyverse.org/reference/tibble.html)
+  object of class [data.frame](https://rdrr.io/r/base/data.frame.html),
+  [tibble](https://tibble.tidyverse.org/reference/tibble.html), or
+  [data.table](https://rdrr.io/pkg/data.table/man/data.table.html)
 
 - `mode`:
 
